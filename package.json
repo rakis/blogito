@@ -17,8 +17,8 @@
   "author": "Victor Nghe",
   "license": "MIT",
   "dependencies": {
-    "@astrojs/rss": "^4.0.19",
-    "astro": "^7.4.13"
+    "@astrojs/rss": "^4.0.20",
+    "astro": "^7.4.14"
   },
   "devDependencies": {
     "@astrojs/check": "^0.9.12",
